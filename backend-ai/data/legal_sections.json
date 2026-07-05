@@ -1,0 +1,62 @@
+[
+  {
+    "section_code": "BNS 303",
+    "old_ipc_code": "IPC 379",
+    "title": "Theft",
+    "statutory_conditions": "Whoever, intending to take dishonestly any movable property out of the possession of any person without that person's consent, moves that property in order to such taking, is said to commit theft.",
+    "required_evidence": [
+      "CCTV footage or video recording of the act",
+      "Eyewitness testimony of the incident",
+      "Recovery memo of the stolen property from the suspect",
+      "Proof of ownership of the property (invoice/bill)"
+    ]
+  },
+  {
+    "section_code": "BNS 318",
+    "old_ipc_code": "IPC 420",
+    "title": "Cheating and Dishonestly Inducing Delivery of Property",
+    "statutory_conditions": "Whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person, or to make, alter or destroy the whole or any part of a valuable security, or anything which is signed or sealed, and which is capable of being converted into a valuable security.",
+    "required_evidence": [
+      "Bank transaction statements showing transfer of funds",
+      "Chat transcripts, emails, or communication records showing deception",
+      "Fake documents, websites, or profile screenshots used by the suspect",
+      "Call detail records (CDR) or audio recordings of conversations"
+    ]
+  },
+  {
+    "section_code": "BNS 115",
+    "old_ipc_code": "IPC 323",
+    "title": "Voluntarily Causing Hurt",
+    "statutory_conditions": "Whoever does any act with the intention of thereby causing hurt to any person, or with the knowledge that he is likely thereby to cause hurt to any person, and does thereby cause hurt to any person, is said voluntarily to cause hurt.",
+    "required_evidence": [
+      "Medical examination report (Medico-Legal Case / MLC)",
+      "Photographs of injuries sustained",
+      "Eyewitness statements from the scene",
+      "Weapon or instrument used (if applicable)"
+    ]
+  },
+  {
+    "section_code": "BNS 103",
+    "old_ipc_code": "IPC 302",
+    "title": "Murder",
+    "statutory_conditions": "Except in the cases hereinafter excepted, culpable homicide is murder, if the act by which the death is caused is done with the intention of causing death, or causing such bodily injury as the offender knows to be likely to cause death, or if it is sufficient in the ordinary course of nature to cause death, or if the person committing the act knows that it is so imminently dangerous that it must, in all probability, cause death.",
+    "required_evidence": [
+      "Post-mortem examination report detailing cause of death",
+      "Forensic / FSL report of crime scene, blood splatter, and weapons",
+      "Eyewitness testimony or last seen theory testimony",
+      "Motive evidence and call detail records of suspect and victim"
+    ]
+  },
+  {
+    "section_code": "BNS 351",
+    "old_ipc_code": "IPC 506",
+    "title": "Criminal Intimidation",
+    "statutory_conditions": "Whoever threatens another with any injury to his person, reputation or property, or to the person or reputation of any one in whom that person is interested, with intent to cause alarm to that person, or to cause that person to do any act which he is not legally bound to do, or to omit to do any act which that person is legally entitled to do, as the means of avoiding the execution of such threat.",
+    "required_evidence": [
+      "Audio/video recordings of the threats",
+      "Screenshots of threat messages (WhatsApp, SMS, Email, Social Media)",
+      "Eyewitness statements of threats made in public",
+      "Call logs showing high frequency of threatening calls"
+    ]
+  }
+]
