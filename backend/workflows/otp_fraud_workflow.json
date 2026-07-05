@@ -1,0 +1,53 @@
+{
+  "fraud_type": "OTP_FRAUD",
+  "fraud_description": "Unauthorized transactions using OTP interception/theft",
+  "investigation_days_estimate": 18,
+  "ipc_sections": [
+    {"section": "66", "title": "Hacking", "act": "IT Act"},
+    {"section": "66C", "title": "Identity Theft", "act": "IT Act"},
+    {"section": "420", "title": "Cheating", "act": "IPC"}
+  ],
+  "evidence_paths": [
+    {
+      "path_name": "CALLED_MOBILE",
+      "description": "Victim's mobile that received OTP",
+      "checklist": [
+        {"id": 1, "name": "CDR (Call Detail Record)", "source": "Victim's Telecom Provider"},
+        {"id": 2, "name": "SDR (SMS Detail Record)", "source": "Victim's Telecom Provider"},
+        {"id": 3, "name": "CAF (Customer Authentication Form)", "source": "Victim's Telecom Provider"},
+        {"id": 4, "name": "IMEI Run", "source": "Mobile Device"},
+        {"id": 5, "name": "Location Coordinates", "source": "CDR Analysis"}
+      ]
+    },
+    {
+      "path_name": "BANK_ACCOUNT",
+      "description": "Financial trail of fraudulent transaction",
+      "checklist": [
+        {"id": 6, "name": "Account Holder KYC", "source": "Victim's Bank"},
+        {"id": 7, "name": "Transaction Statement", "source": "Victim's Bank"},
+        {"id": 8, "name": "ATM/CCTV Footage", "source": "Victim's Bank"},
+        {"id": 9, "name": "Transaction IP Address", "source": "Net Banking Logs"},
+        {"id": 10, "name": "Beneficiary Account Details", "source": "Victim's Bank"}
+      ]
+    },
+    {
+      "path_name": "WALLET",
+      "description": "Digital wallet transaction (if applicable)",
+      "checklist": [
+        {"id": 11, "name": "Registered Mobile Number", "source": "Wallet Provider"},
+        {"id": 12, "name": "CDR+SDR+CAF", "source": "Wallet Telecom Provider"},
+        {"id": 13, "name": "IMEI Trace", "source": "Device Analysis"},
+        {"id": 14, "name": "Location of CDR", "source": "Cell Tower Data"},
+        {"id": 15, "name": "Wallet Transaction Logs", "source": "Wallet Provider"}
+      ]
+    }
+  ],
+  "communication_templates": [
+    {"id": 1, "type": "IPDR_VICTIM_MOBILE", "recipient": "Victim's Telecom Provider", "days_to_receive": 7},
+    {"id": 2, "type": "IPDR_ATTACKER_MOBILE", "recipient": "Attacker's Telecom Provider", "days_to_receive": 7},
+    {"id": 3, "type": "BANK_LETTER", "recipient": "Victim's Bank", "days_to_receive": 5},
+    {"id": 4, "type": "BENEFICIARY_BANK_LETTER", "recipient": "Beneficiary Bank", "days_to_receive": 5},
+    {"id": 5, "type": "WALLET_LETTER", "recipient": "Wallet Provider", "days_to_receive": 7},
+    {"id": 6, "type": "ISP_LETTER", "recipient": "Internet Service Provider", "days_to_receive": 7}
+  ]
+}
